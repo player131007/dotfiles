@@ -9,7 +9,6 @@
 
   services = {
     dbus.implementation = "broker";
-    flatpak.enable = true;
     fwupd.enable = true;
     pipewire = {
       enable = true;
