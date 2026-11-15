@@ -5,6 +5,7 @@
   pkg-config,
   openssl,
   sqlite,
+  zstd,
 }:
 
 rustPlatform.buildRustPackage {
@@ -29,6 +30,7 @@ rustPlatform.buildRustPackage {
   buildInputs = [
     openssl
     sqlite
+    zstd
   ];
 
   meta = {
