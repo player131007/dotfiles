@@ -1,5 +1,6 @@
 {
   lib,
+  myPkgs,
   pkgs,
   tmpfilesArg,
   wrappers,
@@ -44,6 +45,8 @@
         kakoune
         firefox
         ;
+
+      inherit (myPkgs) mocktail;
 
       zathura = pkgs.zathura.override {
         plugins = [ pkgs.zathuraPkgs.zathura_pdf_mupdf ];
