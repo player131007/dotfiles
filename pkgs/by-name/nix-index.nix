@@ -10,13 +10,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "nix-index";
-  version = "0-unstable-2026-07-25";
+  version = "0-unstable-2026-11-15";
 
   src = fetchFromGitHub {
     owner = "player131007";
     repo = "nix-index";
-    rev = "f8e974c19ed22bc27971811872f0e6fc8962e14e";
-    hash = "sha256-0edLDfOi7sMy9CrednMCkYcVe1otzediyVaAUUL3xMc=";
+    rev = "a4d47945ffee857e6afcf8c4aa752116437f8ed1";
+    hash = "sha256-x5uOWff2zKWhAkUIGqXgmZP+vQ62poQNvdjwOb37YXs=";
   };
 
   cargoHash = "sha256-aPHy/pb0kS60d/H7yxRf6T9RBWjaJYEmT2DwqBwsOKM=";
