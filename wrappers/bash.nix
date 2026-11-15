@@ -19,7 +19,7 @@
         "/carapace"
         "/direnv"
       ];
-      mergeFunc = merge.strings.concatLines;
+      merge = merge.strings.concatLines;
     };
 
     package = {

@@ -19,7 +19,7 @@
         "/obs"
         "/looking-glass"
       ];
-      mergeFunc = merge.lists.concat;
+      merge = merge.lists.concat;
     };
 
     package = {
