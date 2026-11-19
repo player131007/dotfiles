@@ -34,14 +34,14 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "mocktail";
-  version = "1.0.5-unstable-2026-11-10";
+  version = "1.0.5-unstable-2026-12-05";
 
   src = fetchFromGitHub {
     owner = "komaruworld";
     repo = "mocktail";
-    rev = "ede9080ed8a8322baf4906fb629df83a3e7b2faa";
+    rev = "8423a4c43c4cfdce14510408c77b5239ebc49417";
     fetchSubmodules = true;
-    hash = "sha256-vyAHy9OzP4PDrj+63NKrALl/2k3gTIYE1nJEi90e3n0=";
+    hash = "sha256-E9p06o9VhBS98FVHGtvdGyGWaYNwMV/IU722ezfEJjw=";
   };
 
   nativeBuildInputs = [
