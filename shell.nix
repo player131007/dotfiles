@@ -8,20 +8,16 @@ in
 let
   inherit (builtins) mapAttrs attrValues;
 
-  base = [
-    (wrappers.kakoune { })
-    pkgs.nixfmt
-    pkgs.nixd
-  ];
 in
-{
-  default = pkgs.mkShellNoCC {
-    packages =
-      (
-        removeAttrs wrappers [ "self" ]
-        |> mapAttrs (_name: module: module { }) # the comment is here to make the expr not a single line
-        |> attrValues
-      )
-      ++ base;
-  };
+pkgs.mkShellNoCC {
+  packages =
+    (
+      removeAttrs wrappers [ "self" ]
+      |> mapAttrs (_name: module: module { }) # the comment is here to make the expr not a single line
+      |> attrValues
+    )
+    ++ [
+      pkgs.nixfmt
+      pkgs.nixd
+    ];
 }
