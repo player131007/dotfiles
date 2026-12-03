@@ -8,7 +8,7 @@
   imports = [ ./network.nix ];
 
   _module.args = lib.fix (self: {
-    myPkgs = self.wrappers'.self.args.options.pkgs;
+    myPkgs = self.wrappers'.self.options.pkgs;
     wrappers' = import ../../wrappers { inherit pkgs; };
     wrappers =
       self.wrappers'

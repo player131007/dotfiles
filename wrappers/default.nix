@@ -21,19 +21,14 @@ let
   root.modules = adios.lib.inject [
     adios-wrappers
     wrappers
+    {
+      nixpkgs.options.pkgs.default = pkgs;
+      self.options = {
+        pkgs.default = import ../pkgs { inherit pkgs; };
+        lib.default = import ../lib.nix { inherit (pkgs) lib; };
+      };
+      nix-index.options.nix-index-cache.default = nix-index-cache.nix-index-cache;
+    }
   ];
-
-  tree = adios root {
-    options = {
-      "/nixpkgs" = { inherit pkgs; };
-      "/self" = {
-        pkgs = import ../pkgs { inherit pkgs; };
-        lib = import ../lib.nix { inherit (pkgs) lib; };
-      };
-      "/nix-index" = {
-        inherit (nix-index-cache) nix-index-cache;
-      };
-    };
-  };
 in
-builtins.intersectAttrs wrappers tree.modules
+builtins.intersectAttrs wrappers (adios.eval root).modules
