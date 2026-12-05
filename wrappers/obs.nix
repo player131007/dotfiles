@@ -13,12 +13,12 @@
   options = {
     plugins = {
       type = types.listOf types.derivation;
-      default = [ ];
+      default = promise (
+        { inputs }: [
+          inputs.nixpkgs.pkgs.obs-studio-plugins.obs-pipewire-audio-capture
+        ]
+      );
       description = "List of plugins to be injected into the wrapped package.";
-      mutators = [
-        "/obs"
-        "/looking-glass"
-      ];
       merge = merge.lists.concat;
     };
 
@@ -28,12 +28,6 @@
       description = "The obs-studio package to be wrapped.";
     };
   };
-
-  mutations."/obs".plugins = promise (
-    { inputs }: [
-      inputs.nixpkgs.pkgs.obs-studio-plugins.obs-pipewire-audio-capture
-    ]
-  );
 
   inputs.mkWrapper.options = promise (
     { options, inputs }:
