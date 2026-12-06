@@ -10,6 +10,7 @@
   services = {
     dbus.implementation = "broker";
     fwupd.enable = true;
+    bootvine.enable = true;
     pipewire = {
       enable = true;
       alsa.enable = true;
