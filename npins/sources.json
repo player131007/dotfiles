@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ac5f1d5b692eaec55115088123d56b52ae57c440",
-      "url": "https://github.com/llakala/lladios/archive/ac5f1d5b692eaec55115088123d56b52ae57c440.tar.gz",
-      "hash": "sha256-EBQaCx1TjUGPke2UYWedGi33UM7+cTfhSRLtBwcD/XE="
+      "revision": "57b787b56cd262eb7cc39d3ff7732c0384c4181d",
+      "url": "https://github.com/llakala/lladios/archive/57b787b56cd262eb7cc39d3ff7732c0384c4181d.tar.gz",
+      "hash": "sha256-7OPe3+oXqnTJYKpOA2GT+yf32PAMNo9zPL6ekGsliMI="
     },
     "adios-wrappers": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "2de6b17051df269cae98f17045282ee74e3241ff",
-      "url": "https://github.com/llakala/adios-wrappers/archive/2de6b17051df269cae98f17045282ee74e3241ff.tar.gz",
-      "hash": "sha256-soqjB4eDHqPHnH9Qn9QEg7z0+Cflxao19WZrgSFwReA="
+      "revision": "241002cb7fba70a8e082bc3186a388de8909bee4",
+      "url": "https://github.com/llakala/adios-wrappers/archive/241002cb7fba70a8e082bc3186a388de8909bee4.tar.gz",
+      "hash": "sha256-ovm3yT9X9jMkr3nce1ulw5kfWYMAeedFfwWzWzJo530="
     },
     "nix-index-cache": {
       "type": "GitRelease",
@@ -37,17 +37,17 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "2026.11.15+011621",
-      "revision": "6b328f434aa02a33e24d7f03bc883984833d40c8",
-      "url": "https://api.github.com/repos/player131007/nix-index-cache/tarball/refs/tags/2026.11.15+011621",
-      "hash": "sha256-gQQvq5UrhUVlxeJ9bDfOTE+Y1WAx25e/u1dU1qrnPiQ="
+      "version": "2026.12.06+024126",
+      "revision": "f0072db4b2a62ec3ffe264edc6c926544572792e",
+      "url": "https://api.github.com/repos/player131007/nix-index-cache/tarball/refs/tags/2026.12.06+024126",
+      "hash": "sha256-9zZgFRsmzaR0rsDJd+gicU3Pnq5x6Z9LzuQt1E4Yt3U="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.zst",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1117658.d4f25a3e5620/nixexprs.tar.zst",
-      "hash": "sha256-W60urNAgQVS8bhNWH0bQsYoiagds8m38oTDUjEOM9FE="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst",
+      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
     }
   },
   "version": 8
